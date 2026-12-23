@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#101114">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>تفعيل الدفّة | DAFFH PRO</title>
+  <meta name="description" content="افتح رابط التفعيل على هاتفك في تطبيق الدفّة لايت.">
+  <link rel="canonical" href="https://gps-rfq.github.io/a/">
+  <link rel="icon" href="data:,">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DAFFH">
+  <meta property="og:title" content="DAFFH PRO | تفعيل الدفّة">
+  <meta property="og:description" content="اضغط هنا للتفعيل داخل تطبيق الدفّة لايت.">
+  <meta property="og:url" content="https://gps-rfq.github.io/a/">
+  <meta property="og:image" content="https://gps-rfq.github.io/a/activation-card.png">
+  <meta property="og:image:secure_url" content="https://gps-rfq.github.io/a/activation-card.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DAFFH PRO — اضغط هنا للتفعيل">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DAFFH PRO | تفعيل الدفّة">
+  <meta name="twitter:image" content="https://gps-rfq.github.io/a/activation-card.png">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;color:#f6f6f7;background:radial-gradient(ellipse at top,#35291e,transparent 55%),#101114;
+      font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;min-height:100vh;min-height:100svh;
+      display:grid;place-items:center;padding:clamp(12px,4vw,32px)}
+    main{width:min(100%,470px);min-width:0;border:1px solid #51402d;background:#202125;
+      border-radius:24px;overflow:hidden;text-align:center;box-shadow:0 20px 64px #0006}
+    img{display:block;width:100%;height:auto}
+    section{padding:clamp(18px,5vw,30px)}
+    h1{font-size:clamp(1.28rem,4vw,1.6rem);margin:0;line-height:1.44}
+    p{font-size:1rem;line-height:1.75;color:#d6d7dc;margin:10px 0 20px;text-wrap:pretty}
+    a{color:#ffbf77;text-decoration-thickness:1px;text-underline-offset:4px}
+    #open,#store{display:flex;align-items:center;justify-content:center;min-height:48px;
+      font-weight:650;line-height:1.5;padding:10px 12px;border-radius:13px}
+    #open[hidden]{display:none}
+    #open:not([hidden]),#open[hidden]+#store{background:linear-gradient(#ffb75e,#ff8b18);color:#211202;text-decoration:none}
+    #hint{border-top:1px solid #ffffff1c;padding-top:16px;margin:14px 0 0;font-size:.9rem;color:#bfc3ca}
+    a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+    #art:focus-visible{display:block;outline-offset:-3px}
+  </style>
+</head>
+<body>
+<main>
+  <a id="art" href="https://play.google.com/store/apps/details?id=com.rafeeq.daffah" rel="noreferrer">
+    <img src="/a/activation-card.png" alt="DAFFH PRO" width="1200" height="630">
+  </a>
+  <section>
+    <h1 id="heading">تفعيل الدفّة لايت</h1>
+    <p id="intro">افتح الرابط على هاتف أندرويد الذي تريد تفعيله. إذا احتجت إلى تثبيت التطبيق أو تحديثه، افتح الرابط الأصلي من الرسالة مرة أخرى بعد التثبيت.</p>
+    <a id="open" hidden rel="noreferrer">فتح الدفّة لايت</a>
+    <a id="store" href="https://play.google.com/store/apps/details?id=com.rafeeq.daffah" rel="noreferrer">الدفّة لايت على Google Play</a>
+    <p id="hint">إذا فُتح الرابط في المتصفح، فعّل «فتح الروابط المتوافقة» من إعدادات التطبيق على هاتفك، ثم اضغط على الرابط الأصلي من جديد.</p>
+  </section>
+</main>
+<script>
+(() => {
+  'use strict';
+  const find = id => document.getElementById(id);
+  const text = {
+    en: ['Activate DAFFH Lite', 'Open the link on the Android phone you want to activate. If you install or update the app, tap the original link in your message again.', 'Open DAFFH Lite', 'DAFFH Lite on Google Play', 'If the link opens in your browser, enable “Open supported links” in the app settings and tap the original link again.'],
+    fr: ['Activer DAFFH Lite', 'Ouvrez le lien sur le téléphone Android à activer. Après une installation ou une mise à jour, touchez à nouveau le lien dans le message d’origine.', 'Ouvrir DAFFH Lite', 'DAFFH Lite sur Google Play', 'Si le lien ouvre le navigateur, autorisez l’ouverture des liens compatibles dans les paramètres de l’application, puis retouchez le lien d’origine.'],
+    de: ['DAFFH Lite aktivieren', 'Öffne den Link auf dem Android-Smartphone, das du aktivieren möchtest. Tippe nach der Installation oder einem Update erneut auf den Link in der ursprünglichen Nachricht.', 'DAFFH Lite öffnen', 'DAFFH Lite bei Google Play', 'Falls sich der Browser öffnet, aktiviere „Unterstützte Links öffnen“ in den App-Einstellungen und tippe erneut auf den ursprünglichen Link.']
+  };
+  const lang = (navigator.language || 'ar').slice(0,2).toLowerCase();
+  if (lang !== 'ar') {
+    const key = ['de','fr'].includes(lang) ? lang : 'en';
+    document.documentElement.lang = key;
+    document.documentElement.dir = 'ltr';
+    ['heading','intro','open','store','hint'].forEach((id,i) => { find(id).textContent = text[key][i]; });
+    document.title = text[key][0];
+  }
+  const store = find('store').href;
+  const art = find('art');
+  const btn = find('open');
+  art.setAttribute('aria-label',find('store').textContent);
+  if (!/Android/i.test(navigator.userAgent)) return;
+  // لا تُرسل الصفحة طلب تفعيل. لا نمرر إلى التطبيق إلا ثمانية أرقام، وبنقرة المستخدم فقط.
+  function prepare() {
+    const hash = location.hash;
+    // الرابط التالف يُبلّغ التطبيق بالخطأ دون تمرير محتواه أو اقتطاع رقم أقصر.
+    const valid = !location.search && hash.length === 9 && /^#[0-9]{8}$/.test(hash);
+    const code = valid ? hash : (hash || location.search ? '#invalid' : '');
+    const link = 'intent://gps-rfq.github.io/a/' + code +
+      '#Intent;scheme=https;package=com.rafeeq.daffah;S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
+    btn.href = art.href = link;
+    btn.hidden = false;
+    art.setAttribute('aria-label',btn.textContent);
+  }
+  prepare();
+  window.addEventListener('hashchange',prepare);
+})();
+</script>
+</body>
+</html>
